@@ -1,0 +1,119 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 24 Nov 2026, 19.33.15
+    Author     : ASUS L1400
+*/
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  margin: 24px;
+  color: #1f2937;
+}
+
+/* 1. Judul utama rata tengah */
+.judul-utama {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* 2. Tabel rapi: header beda warna + padding setiap sel */
+.tabel-model {
+  width: 100%;
+  max-width: 720px;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.tabel-model th,
+.tabel-model td {
+  border: 1px solid #9ca3af;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.tabel-model thead th {
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+/* 3. Sorot satu baris model terbaik dengan ID unik */
+#baris-model-terbaik {
+  background-color: #dcfce7;
+  font-weight: bold;
+}
+
+/* 4. Kata "terbaik" pada kesimpulan: kuning + miring + inline (tidak memecah baris) */
+.sorot-terbaik {
+  display: inline;
+  background-color: #fef08a;
+  font-style: italic;
+  padding: 0 3px;
+}
+
+/* 5. Form di dalam kotak abu-abu muda + padding + margin jarak */
+.kotak-form {
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 18px 20px;
+  margin-top: 28px;
+  max-width: 480px;
+}
+
+.kotak-form h3 {
+  margin-top: 0;
+}
+
+.field-group {
+  margin-bottom: 14px;
+}
+
+.field-group > label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+}
+
+fieldset.field-group {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+}
+
+.opsi-inline {
+  margin-right: 14px;
+}
+
+.aksi-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.aksi-form button {
+  padding: 8px 14px;
+  cursor: pointer;
+}
